@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" viewBox="0 0 600 64" width="600" height="64"><title>Contact</title>
+<style>text{font-family:Inter,"Segoe UI",Arial,sans-serif;letter-spacing:-.3px}
+@keyframes rise{0%,100%{transform:translateY(11px);opacity:.92}12%,90%{transform:translateY(0);opacity:1}}
+@keyframes shift{0%,100%{transform:translateY(0);opacity:1}50%{transform:translateY(-13px);opacity:.55}}
+@keyframes bar{0%,100%{transform:scaleX(.04)}27%,87%{transform:scaleX(1)}}
+@keyframes type{0%{clip-path:inset(0 100% 0 0)}31%,96%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 100% 0 0)}}
+@keyframes music{0%,100%{transform:scaleY(.5)}50%{transform:scaleY(1.05)}}
+@media(prefers-reduced-motion:no-preference){.g{animation:rise 7s both infinite}.d{animation:shift 5s ease-in-out infinite}.m{transform-box:fill-box;transform-origin:center;animation:music 1.65s ease-in-out infinite}.b{transform-box:fill-box;transform-origin:right;animation:bar 7s both infinite}.t{transform-box:fill-box;transform-origin:left;animation:type 7s steps(30) both infinite}}
+</style><rect x="0" y="0" width="600" height="64" rx="12" fill="#151a23"/><circle cx="29" cy="32" r="8" fill="#8bdba8"/><text x="51" y="40" fill="#fafafa" font-size="25" font-weight="650" text-anchor="start">Open to internships</text><text x="573" y="40" fill="#b9c2ce" font-size="23" font-weight="600" text-anchor="end">Telegram ↗</text></svg>
