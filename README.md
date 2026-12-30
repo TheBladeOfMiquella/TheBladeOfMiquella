@@ -4,11 +4,11 @@
 
 ## Selected projects
 
-<a href="films/Setl.mp4"><picture><source media="(max-width: 650px)" srcset="assets/setl-sm.svg"><img src="assets/setl.svg" width="100%" alt="Setl Group × HSE · 150 months of cash flows and three exit strategies · Watch 40 seconds"></picture></a>
+<a href="https://github.com/TheBladeOfMiquella/TheBladeOfMiquella/raw/main/films/Setl.mp4" title="Download the 40-second film (MP4)"><picture><source media="(max-width: 650px)" srcset="assets/setl-sm.svg"><img src="assets/setl.svg" width="100%" alt="Setl Group × HSE · 150 months of cash flows and three exit strategies · Watch 40 seconds"></picture></a>
 
 [Setl Group](https://github.com/TheBladeOfMiquella/setl-group-retail-center-case) · [Excel model](https://github.com/TheBladeOfMiquella/setl-group-retail-center-case/tree/main/model) · [Investment deck](https://github.com/TheBladeOfMiquella/setl-group-retail-center-case/blob/main/presentation/setl_tc_presentation.pdf)
 
-<a href="films/PhD.mp4"><picture><source media="(max-width: 650px)" srcset="assets/phd-sm.svg"><img src="assets/phd.svg" width="100%" alt="Why do PhD students consider leaving? · HSE hackathon finalist · Watch the analysis in 40 seconds"></picture></a>
+<a href="https://github.com/TheBladeOfMiquella/TheBladeOfMiquella/raw/main/films/PhD.mp4" title="Download the 40-second film (MP4)"><picture><source media="(max-width: 650px)" srcset="assets/phd-sm.svg"><img src="assets/phd.svg" width="100%" alt="Why do PhD students consider leaving? · HSE hackathon finalist · Watch the analysis in 40 seconds"></picture></a>
 
 I fitted 15 logistic models to each of 20 datasets imputed with MICE. With 4,569 respondents in every model, I could compare how much each group of factors added to Tjur’s R².
 

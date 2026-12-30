@@ -1,6 +1,6 @@
 # Why do PhD students consider leaving?
 
-[Study](https://github.com/TheBladeOfMiquella/aspirants-dropout-intention) · [Python implementation](https://github.com/TheBladeOfMiquella/aspirants-dropout-intention/blob/main/analysis/models_decomp.py) · [Results](https://github.com/TheBladeOfMiquella/aspirants-dropout-intention/blob/main/reports/models_decomp_report.md) · [Slides](https://github.com/TheBladeOfMiquella/aspirants-dropout-intention/blob/main/presentation/pitch_hse_ivo_2026.pdf) · [Film](films/PhD.mp4)
+[Study](https://github.com/TheBladeOfMiquella/aspirants-dropout-intention) · [Python implementation](https://github.com/TheBladeOfMiquella/aspirants-dropout-intention/blob/main/analysis/models_decomp.py) · [Results](https://github.com/TheBladeOfMiquella/aspirants-dropout-intention/blob/main/reports/models_decomp_report.md) · [Slides](https://github.com/TheBladeOfMiquella/aspirants-dropout-intention/blob/main/presentation/pitch_hse_ivo_2026.pdf) · [Download film (MP4)](https://github.com/TheBladeOfMiquella/TheBladeOfMiquella/raw/main/films/PhD.mp4)
 
 The 2021 survey covered 5,007 doctoral students at 248 Russian universities. I studied **intentions to leave**. A single survey wave cannot establish what caused students to leave or tell us who eventually did.
 
